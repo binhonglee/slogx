@@ -21,7 +21,7 @@
   "dependencies": {
     "lucide-preact": "1.78.0",
     "preact": "11.2.0",
-    "ws": "8.23.0"
+    "ws": "8.23.1"
   },
   "devDependencies": {
     "@docusaurus/core": "3.10.2",
